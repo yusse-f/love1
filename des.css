@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom right, #ffe0f0, #ffc0cb);
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    position: relative;
+}
+
+.valentine-gif {
+    width: 140px;
+    height: auto;
+    display: block;
+    margin: 0 auto 18px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: transform .2s ease, box-shadow .25s ease;
+}
+
+.valentine-gif.celebrate {
+    transform: scale(1.18) rotate(-4deg);
+    box-shadow: 0 18px 36px rgba(226,78,114,0.24);
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    margin-top: 6px;
+}
+
+.buttons button {
+    font-size: 1rem;
+    padding: 8px 14px;
+    margin: 0;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.12s ease, background 0.12s ease;
+    position: relative;
+    box-shadow: 0 5px 8px rgba(0,0,0,0.12);
+}
+
+#yesBtn {
+    background-color: #28a745;
+    color: white;
+    width: 120px;
+    height: 120px;
+    font-size: 3.5rem;
+    font-weight: 700;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}
+
+/* when yes is grown we additionally style via this class */
+#yesBtn.grown {
+    background-color: #23923a;
+}
+
+
+#yesBtn:hover {
+    background-color: #218838;
+    transform: scale(1.03);
+}
+
+#noBtn {
+    background-color: #ff6b6b;
+    color: white;
+    font-size: 0.9rem;
+    padding: 8px;
+    border-radius: 12px;
+    white-space: normal;
+    text-align: center;
+}
+
+#noBtn:hover {
+    background-color: #c82333;
+    transform: translateY(-2px);
+}
+
+footer {
+    position: absolute;
+    bottom: 10px;
+    font-size: 0.9rem;
+    color: #555;
+}
